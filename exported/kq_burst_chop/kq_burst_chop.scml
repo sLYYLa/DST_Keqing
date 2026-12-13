@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="b5">
+    <folder id="0" name="kq_burst">
+        <file id="0" name="kq_burst/burst_1.png" width="600" height="200" pivot_x="0.790791" pivot_y="0.506255"/>
+        <file id="1" name="kq_burst/dazhao_2.png" width="1800" height="1000" pivot_x="0.178393" pivot_y="0.500729"/>
+        <file id="2" name="kq_burst/dazhao_1.png" width="1800" height="1000" pivot_x="0.618634" pivot_y="0.498605"/>
+        <file id="3" name="kq_burst/burst_2.png" width="1800" height="1000" pivot_x="0.50466" pivot_y="0.482161"/>
+        <file id="4" name="kq_burst/dazhao_3.png" width="3000" height="1000" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="5" name="kq_burst/dazhao_4.png" width="1800" height="1000" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="6" name="kq_burst/dazhao_5.png" width="1800" height="1000" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="7" name="kq_burst/dazhao_6.png" width="1800" height="1000" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="8" name="kq_burst/dazhao_7.png" width="1800" height="1000" pivot_x="0.5" pivot_y="0.5"/>
+        <file id="9" name="kq_burst/dazhao_8.png" width="1800" height="1000" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <entity id="0" name="kq_burst_chop">
+        <animation id="0" name="idle_1" length="400">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="burst_1" folder="0" file="0" abs_x="796.687447" abs_y="277.202489" abs_pivot_x="0.790791" abs_pivot_y="0.506255" abs_angle="12.742029" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="50">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                </key>
+                <key id="2" time="100">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="0" z_index="2"/>
+                </key>
+                <key id="3" time="150">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="2" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="1" z_index="3"/>
+                </key>
+                <key id="4" time="200">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="3" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="2" z_index="3"/>
+                </key>
+                <key id="5" time="250">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="3" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="2" z_index="3"/>
+                </key>
+                <key id="6" time="300">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="3" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="3" z_index="3"/>
+                </key>
+                <key id="7" time="350">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="4" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="3" z_index="3"/>
+                </key>
+                <key id="8" time="400">
+                    <object_ref id="0" timeline="0" key="4" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="5" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="5" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="4" z_index="3"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="burst_1">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="796.687447" y="277.202489" angle="12.742029"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <object folder="0" file="0" x="796.687447" y="277.202489" angle="12.742029" scale_x="2.636596"/>
+                </key>
+                <key id="2" time="150" spin="0">
+                    <object folder="0" file="0" x="796.687447" y="277.202489" angle="12.742029" scale_x="3.866834"/>
+                </key>
+                <key id="3" time="250" spin="0">
+                    <object folder="0" file="0" x="796.687447" y="277.202489" angle="12.742029" scale_x="3.86683" scale_y="0"/>
+                </key>
+                <key id="4" time="400" spin="0">
+                    <object folder="0" file="0" x="796.687447" y="277.202489" angle="12.742029" scale_x="3.86683" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="dazhao_1">
+                <key id="0" time="50" spin="0">
+                    <object folder="0" file="2" x="495" y="-202.934783" angle="337.785045" scale_x="0.514072" scale_y="1.428139"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <object folder="0" file="2" x="495" y="-202.934783" angle="337.785045" scale_x="2.056652" scale_y="3.091386"/>
+                </key>
+                <key id="2" time="150" spin="0">
+                    <object folder="0" file="2" x="495" y="-202.934783" angle="337.785045" scale_x="2.498086" scale_y="1.833796"/>
+                </key>
+                <key id="3" time="200" spin="0">
+                    <object folder="0" file="2" x="495" y="-202.934783" angle="337.785045" scale_x="2.498086" scale_y="1.833796"/>
+                </key>
+                <key id="4" time="300" spin="0">
+                    <object folder="0" file="2" x="492.760144" y="-208.535284" angle="337.785045" scale_x="2.498086" scale_y="0"/>
+                </key>
+                <key id="5" time="400" spin="0">
+                    <object folder="0" file="2" x="492.760144" y="-208.535284" angle="337.785045" scale_x="2.498086" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="burst_2">
+                <key id="0" time="100" spin="-1">
+                    <object folder="0" file="3" x="1027.243275" y="-423.425695" angle="338.406555" scale_x="0.516517" scale_y="1.789489"/>
+                </key>
+                <key id="1" time="150" spin="0">
+                    <object folder="0" file="3" x="96.208792" y="-49.939105" angle="338.201625" scale_x="1.675653" scale_y="1.518669"/>
+                </key>
+                <key id="2" time="200" spin="0">
+                    <object folder="0" file="3" x="96.208792" y="-49.939105" angle="338.201625" scale_x="1.675653" scale_y="1.518669"/>
+                </key>
+                <key id="3" time="300" spin="0">
+                    <object folder="0" file="3" x="96.208792" y="-49.939105" angle="338.201625" scale_x="1.675653" scale_y="0"/>
+                </key>
+                <key id="4" time="400">
+                    <object folder="0" file="3" x="96.208792" y="-49.939105" angle="338.201625" scale_x="1.675653" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="dazhao_2">
+                <key id="0" time="150" spin="0">
+                    <object folder="0" file="1" x="-862.469677" y="325.561971" angle="356.446366" scale_x="0.600383"/>
+                </key>
+                <key id="1" time="200" spin="0">
+                    <object folder="0" file="1" x="-862.469677" y="325.561971" angle="356.446366" scale_x="1.417469"/>
+                </key>
+                <key id="2" time="250" spin="0">
+                    <object folder="0" file="1" x="-862.469677" y="329.010247" angle="356.446366" scale_x="1.975651"/>
+                </key>
+                <key id="3" time="300" spin="0">
+                    <object folder="0" file="1" x="-862.469677" y="329.010247" angle="356.446366" scale_x="1.97565" scale_y="0.5"/>
+                </key>
+                <key id="4" time="350" spin="0">
+                    <object folder="0" file="1" x="-862.469677" y="329.010247" angle="356.446366" scale_x="1.97565" scale_y="0"/>
+                </key>
+                <key id="5" time="400" spin="0">
+                    <object folder="0" file="1" x="-862.469677" y="329.0045" angle="356.446366" scale_x="1.973358" scale_y="0.001667"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="idle_2" length="600">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="dazhao_2_000" folder="0" file="1" abs_x="-1441.666667" abs_y="-320.833333" abs_pivot_x="0.178393" abs_pivot_y="0.500729" abs_angle="11.91239" abs_scale_x="1.547586" abs_scale_y="2.028405" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="60">
+                    <object_ref id="0" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="0" z_index="1"/>
+                </key>
+                <key id="2" time="120">
+                    <object_ref id="0" timeline="1" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="1" z_index="1"/>
+                </key>
+                <key id="3" time="180">
+                    <object_ref id="0" timeline="3" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="0" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="0" z_index="3"/>
+                </key>
+                <key id="4" time="240">
+                    <object_ref id="0" timeline="3" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="3" z_index="1"/>
+                    <object_ref id="2" timeline="0" key="1" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="1" z_index="3"/>
+                </key>
+                <key id="5" time="300">
+                    <object_ref id="0" timeline="5" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="3" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="0" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="2" key="2" z_index="4"/>
+                    <object_ref id="5" timeline="4" key="0" z_index="5"/>
+                </key>
+                <key id="6" time="360">
+                    <object_ref id="0" timeline="5" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="5" z_index="2"/>
+                    <object_ref id="3" timeline="0" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="2" key="3" z_index="4"/>
+                    <object_ref id="5" timeline="6" key="0" z_index="5"/>
+                </key>
+                <key id="7" time="420">
+                    <object_ref id="0" timeline="5" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="2" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="6" z_index="2"/>
+                    <object_ref id="3" timeline="0" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="2" key="4" z_index="4"/>
+                    <object_ref id="5" timeline="6" key="1" z_index="5"/>
+                </key>
+                <key id="8" time="480">
+                    <object_ref id="0" timeline="5" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="3" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="7" z_index="2"/>
+                    <object_ref id="3" timeline="0" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="2" key="5" z_index="4"/>
+                    <object_ref id="5" timeline="6" key="2" z_index="5"/>
+                </key>
+                <key id="9" time="540">
+                    <object_ref id="0" timeline="5" key="4" z_index="0"/>
+                    <object_ref id="1" timeline="4" key="4" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="8" z_index="2"/>
+                    <object_ref id="3" timeline="0" key="2" z_index="3"/>
+                    <object_ref id="4" timeline="2" key="6" z_index="4"/>
+                    <object_ref id="5" timeline="6" key="3" z_index="5"/>
+                </key>
+                <key id="10" time="600">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="2" key="7" z_index="1"/>
+                    <object_ref id="2" timeline="3" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="6" key="4" z_index="3"/>
+                    <object_ref id="4" timeline="5" key="5" z_index="4"/>
+                    <object_ref id="5" timeline="4" key="5" z_index="5"/>
+                    <object_ref id="6" timeline="1" key="9" z_index="6"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="dazhao_2_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-1441.666667" y="-320.833333" angle="11.91239" scale_x="1.547586" scale_y="2.028405"/>
+                </key>
+                <key id="1" time="120" spin="0">
+                    <object folder="0" file="1" x="-1441.666667" y="-320.833333" angle="11.91239" scale_x="3.221086" scale_y="2.028405"/>
+                </key>
+                <key id="2" time="300" spin="0">
+                    <object folder="0" file="1" x="-1441.666667" y="-320.833333" angle="11.91239" scale_x="3.22109" scale_y="0"/>
+                </key>
+                <key id="3" time="600" spin="0">
+                    <object folder="0" file="1" x="-1441.666667" y="-320.833333" angle="11.91239" scale_x="3.22109" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="dazhao_1_000">
+                <key id="0" time="60" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="1.071107" scale_y="2.600822"/>
+                </key>
+                <key id="1" time="120" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="2.214183" scale_y="2.719908"/>
+                </key>
+                <key id="2" time="180" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="3.456224" scale_y="3.678163"/>
+                </key>
+                <key id="3" time="240" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="3.456224" scale_y="3.678163"/>
+                </key>
+                <key id="4" time="300" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="3.45622" scale_y="1.8"/>
+                </key>
+                <key id="5" time="360" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="3.45622" scale_y="0"/>
+                </key>
+                <key id="6" time="420" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="2.9792" scale_y="0"/>
+                </key>
+                <key id="7" time="480" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="2.502177" scale_y="0.650205"/>
+                </key>
+                <key id="8" time="540" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="2.025153" scale_y="1.300411"/>
+                </key>
+                <key id="9" time="600" spin="0">
+                    <object folder="0" file="2" x="-921.428571" y="-192.857143" angle="228.782645" scale_x="2.9792" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="dazhao_2_001">
+                <key id="0" time="180" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="1.253177" scale_y="1.311575"/>
+                </key>
+                <key id="1" time="240" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="2.441274" scale_y="2"/>
+                </key>
+                <key id="2" time="300" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="4.032675" scale_y="2.5"/>
+                </key>
+                <key id="3" time="360" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="4.03268" scale_y="1.25"/>
+                </key>
+                <key id="4" time="420" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="3.63561" scale_y="0"/>
+                </key>
+                <key id="5" time="480" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="3.23854" scale_y="0"/>
+                </key>
+                <key id="6" time="540" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="2.841467" scale_y="0.262315"/>
+                </key>
+                <key id="7" time="600" spin="0">
+                    <object folder="0" file="1" x="1564.285714" y="150" angle="163.092577" scale_x="3.63561" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="dazhao_2_002">
+                <key id="0" time="180" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" angle="349.902496" scale_x="0.814794"/>
+                </key>
+                <key id="1" time="240" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="1.274641" scale_y="1.10177"/>
+                </key>
+                <key id="2" time="300" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.661672" scale_y="1.402077"/>
+                </key>
+                <key id="3" time="360" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.661672" scale_y="1.402077"/>
+                </key>
+                <key id="4" time="600" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="5.357143" angle="349.902496" scale_x="1.15968" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="dazhao_2_003">
+                <key id="0" time="300" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.661672" scale_y="1.402077"/>
+                </key>
+                <key id="1" time="360" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.66167" scale_y="0.7"/>
+                </key>
+                <key id="2" time="420" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.66167" scale_y="0"/>
+                </key>
+                <key id="3" time="480" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.66167" scale_y="0.17526"/>
+                </key>
+                <key id="4" time="540" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.661671" scale_y="0.350519"/>
+                </key>
+                <key id="5" time="600" spin="0">
+                    <object folder="0" file="1" x="-1007.142857" y="7.142857" angle="349.902496" scale_x="2.66167" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="dazhao_1_001">
+                <key id="0" time="300" spin="0">
+                    <object folder="0" file="2" x="810.989011" y="-303.846154" angle="333.239401"/>
+                </key>
+                <key id="1" time="360" spin="0">
+                    <object folder="0" file="2" x="810.989011" y="-303.846154" angle="333.239401" scale_x="1.756414" scale_y="1.22875"/>
+                </key>
+                <key id="2" time="420" spin="0">
+                    <object folder="0" file="2" x="810.989011" y="-303.846154" angle="333.239401" scale_x="2.463872" scale_y="1.810888"/>
+                </key>
+                <key id="3" time="480" spin="0">
+                    <object folder="0" file="2" x="810.989011" y="-303.846154" angle="333.239401" scale_x="2.280888" scale_y="0.983824"/>
+                </key>
+                <key id="4" time="540" spin="0">
+                    <object folder="0" file="2" x="810.989011" y="-303.846154" angle="333.239401" scale_x="2.0979" scale_y="0"/>
+                </key>
+                <key id="5" time="600" spin="0">
+                    <object folder="0" file="2" x="810.989011" y="-303.846154" angle="333.239401" scale_x="2.28394" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="dazhao_2_004">
+                <key id="0" time="360" spin="0">
+                    <object folder="0" file="1" x="-1219.230769" y="50" angle="16.699244" scale_x="1.230645"/>
+                </key>
+                <key id="1" time="420" spin="0">
+                    <object folder="0" file="1" x="-1219.230769" y="50" angle="16.699244" scale_x="2.40277" scale_y="1.461881"/>
+                </key>
+                <key id="2" time="480" spin="0">
+                    <object folder="0" file="1" x="-1219.230769" y="50" angle="16.699244" scale_x="2.40277" scale_y="1.461881"/>
+                </key>
+                <key id="3" time="540" spin="0">
+                    <object folder="0" file="1" x="-1213.675214" y="50" angle="16.699244" scale_x="3" scale_y="0.7"/>
+                </key>
+                <key id="4" time="600" spin="0">
+                    <object folder="0" file="1" x="-1213.675214" y="50" angle="16.699244" scale_x="3" scale_y="0"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="2" name="idle_3" length="400">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="dazhao_1_002" folder="0" file="2" abs_x="470.972887" abs_y="-271.929825" abs_pivot_x="0.618634" abs_pivot_y="0.498605" abs_angle="348.980832" abs_scale_x="1" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="50">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                    <object_ref id="2" timeline="3" key="0" z_index="2"/>
+                </key>
+                <key id="2" time="100">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                    <object_ref id="2" timeline="3" key="1" z_index="2"/>
+                </key>
+                <key id="3" time="150">
+                    <object_ref id="0" timeline="2" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="3" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="2" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="2" z_index="3"/>
+                </key>
+                <key id="4" time="200">
+                    <object_ref id="0" timeline="2" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="4" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="3" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="3" z_index="3"/>
+                </key>
+                <key id="5" time="250">
+                    <object_ref id="0" timeline="2" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="0" key="5" z_index="1"/>
+                    <object_ref id="2" timeline="1" key="4" z_index="2"/>
+                    <object_ref id="3" timeline="3" key="4" z_index="3"/>
+                </key>
+                <key id="6" time="300">
+                    <object_ref id="0" timeline="0" key="5" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="5" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="3" z_index="2"/>
+                </key>
+                <key id="7" time="350">
+                    <object_ref id="0" timeline="0" key="5" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="5" z_index="1"/>
+                    <object_ref id="2" timeline="2" key="4" z_index="2"/>
+                </key>
+                <key id="8" time="400">
+                    <object_ref id="0" timeline="0" key="6" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="6" z_index="1"/>
+                    <object_ref id="2" timeline="3" key="6" z_index="2"/>
+                    <object_ref id="3" timeline="2" key="5" z_index="3"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="dazhao_1_002">
+                <key id="0" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832"/>
+                </key>
+                <key id="1" time="50" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832" scale_x="1.854729" scale_y="1.427564"/>
+                </key>
+                <key id="2" time="100" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832" scale_x="2.788779" scale_y="2.515147"/>
+                </key>
+                <key id="3" time="150" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832" scale_x="2.788779" scale_y="2.515147"/>
+                </key>
+                <key id="4" time="200" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832" scale_x="2.78878" scale_y="1.7"/>
+                </key>
+                <key id="5" time="250" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832" scale_x="2.78878" scale_y="0"/>
+                </key>
+                <key id="6" time="400" spin="0">
+                    <object folder="0" file="2" x="470.972887" y="-271.929825" angle="348.980832" scale_x="2.78878" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="dazhao_2_005">
+                <key id="0" time="50" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192" scale_x="1.581867" scale_y="1.149056"/>
+                </key>
+                <key id="2" time="150" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192" scale_x="2.093387" scale_y="2.093781"/>
+                </key>
+                <key id="3" time="200" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192" scale_x="2.09339"/>
+                </key>
+                <key id="4" time="250" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192" scale_x="1.8359" scale_y="0.6"/>
+                </key>
+                <key id="5" time="300" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192" scale_x="1.8359" scale_y="0"/>
+                </key>
+                <key id="6" time="400" spin="0">
+                    <object folder="0" file="1" x="-1195.833333" y="-470.833333" angle="32.471192" scale_x="1.8359" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="dazhao_2_006">
+                <key id="0" time="150" spin="0">
+                    <object folder="0" file="1" x="-300" y="612.5" angle="328.869686" scale_x="0.695527"/>
+                </key>
+                <key id="1" time="200" spin="0">
+                    <object folder="0" file="1" x="-300" y="616.666667" angle="328.869686" scale_x="1.290514" scale_y="1.278149"/>
+                </key>
+                <key id="2" time="250" spin="0">
+                    <object folder="0" file="1" x="-300" y="616.666667" angle="328.869686" scale_x="1.772595" scale_y="1.278149"/>
+                </key>
+                <key id="3" time="300" spin="0">
+                    <object folder="0" file="1" x="-300" y="616.666667" angle="328.869686" scale_x="1.77259" scale_y="0.6"/>
+                </key>
+                <key id="4" time="350" spin="0">
+                    <object folder="0" file="1" x="-300" y="616.666667" angle="328.869686" scale_x="1.77259" scale_y="0"/>
+                </key>
+                <key id="5" time="400" spin="0">
+                    <object folder="0" file="1" x="-300" y="616.666667" angle="328.869686" scale_x="1.77259" scale_y="0"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="burst_2_000">
+                <key id="0" time="50" spin="0">
+                    <object folder="0" file="3" x="-1016.666667" y="-341.666667" angle="214.799301" scale_x="1.008842" scale_y="1.512965"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <object folder="0" file="3" x="-1016.666667" y="-341.666667" angle="214.799301" scale_x="1.815436" scale_y="1.512965"/>
+                </key>
+                <key id="2" time="150" spin="0">
+                    <object folder="0" file="3" x="-833.333333" y="-245.833333" angle="214.799301" scale_x="2.992473" scale_y="2.043792"/>
+                </key>
+                <key id="3" time="200" spin="0">
+                    <object folder="0" file="3" x="-833.333333" y="-245.833333" angle="214.799301" scale_x="2.99247"/>
+                </key>
+                <key id="4" time="250" spin="0">
+                    <object folder="0" file="3" x="-833.333333" y="-245.833333" angle="214.799301" scale_x="2.99247" scale_y="0"/>
+                </key>
+                <key id="5" time="300" spin="0">
+                    <object folder="0" file="3" x="-833.333333" y="-245.833333" angle="214.799301" scale_x="2.99247" scale_y="0"/>
+                </key>
+                <key id="6" time="400" spin="0">
+                    <object folder="0" file="3" x="-833.333333" y="-245.833333" angle="214.799301" scale_x="2.99247" scale_y="0"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="3" name="empty" length="300">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="burst_1_000" folder="0" file="0" abs_x="0.080626" abs_y="0.080313" abs_pivot_x="0.504244" abs_pivot_y="0.516482" abs_angle="180" abs_scale_x="0.000064" abs_scale_y="0.000106" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="burst_1_000">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="0.080626" y="0.080313" pivot_x="0.504244" pivot_y="0.516482" angle="180" scale_x="0.000064" scale_y="0.000106"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="4" name="end" length="700">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" name="dazhao_3" folder="0" file="4" abs_x="0" abs_y="0" abs_pivot_x="0.5" abs_pivot_y="0.5" abs_angle="5.532757" abs_scale_x="1.217286" abs_scale_y="1" abs_a="1" timeline="0" key="0" z_index="0"/>
+                </key>
+                <key id="1" time="100">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="0" z_index="1"/>
+                </key>
+                <key id="2" time="200">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="1" z_index="1"/>
+                </key>
+                <key id="3" time="300">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="2" z_index="1"/>
+                </key>
+                <key id="4" time="400">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="3" z_index="1"/>
+                </key>
+                <key id="5" time="500">
+                    <object_ref id="0" timeline="0" key="1" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="4" z_index="1"/>
+                </key>
+                <key id="6" time="550">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="5" z_index="1"/>
+                </key>
+                <key id="7" time="600">
+                    <object_ref id="0" timeline="0" key="2" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="6" z_index="1"/>
+                </key>
+                <key id="8" time="650">
+                    <object_ref id="0" timeline="0" key="3" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="7" z_index="1"/>
+                </key>
+                <key id="9" time="700">
+                    <object_ref id="0" timeline="0" key="4" z_index="0"/>
+                    <object_ref id="1" timeline="1" key="8" z_index="1"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="dazhao_3">
+                <key id="0" spin="0">
+                    <object folder="0" file="4" angle="5.532757" scale_x="1.217286"/>
+                </key>
+                <key id="1" time="300" spin="0">
+                    <object folder="0" file="4" angle="5.532757" scale_x="1.217286" scale_y="0.330807"/>
+                </key>
+                <key id="2" time="550" spin="0">
+                    <object folder="0" file="4" angle="5.532757" scale_x="1.217286" scale_y="0.063319"/>
+                </key>
+                <key id="3" time="650" spin="0">
+                    <object folder="0" file="4" angle="5.532757" scale_x="1.217286" scale_y="0.063319"/>
+                </key>
+                <key id="4" time="700" spin="0">
+                    <object folder="0" file="4" angle="5.532757" scale_x="1.217286" scale_y="0.009821"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="dazhao_4">
+                <key id="0" time="100" spin="0">
+                    <object folder="0" file="5" angle="0"/>
+                </key>
+                <key id="1" time="200" spin="0">
+                    <object folder="0" file="6" angle="0"/>
+                </key>
+                <key id="2" time="300" spin="0">
+                    <object folder="0" file="7" angle="0"/>
+                </key>
+                <key id="3" time="400" spin="0">
+                    <object folder="0" file="8" angle="0"/>
+                </key>
+                <key id="4" time="500" spin="0">
+                    <object folder="0" file="9" angle="0"/>
+                </key>
+                <key id="5" time="550" spin="0">
+                    <object folder="0" file="9" angle="0"/>
+                </key>
+                <key id="6" time="600" spin="0">
+                    <object folder="0" file="9" angle="0" scale_y="0"/>
+                </key>
+                <key id="7" time="650" spin="0">
+                    <object folder="0" file="9" angle="0" scale_y="0"/>
+                </key>
+                <key id="8" time="700" spin="0">
+                    <object folder="0" file="9" angle="0" scale_y="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>
